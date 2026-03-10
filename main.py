@@ -19,3 +19,12 @@ def retirar():
         saldo -= cantidad
         print("Has retirado: ", cantidad)
         print("Tu nuevo saldo es: ", saldo)
+        
+def depositar():
+    print("Depositar dinero")
+    print("Ingrese la cantidad a depositar: ")
+    cantidad = int(input())
+    saldo += cantidad
+    print("Has depositado: ", cantidad)
+    print("Tu nuevo saldo es: ", saldo)
+    
