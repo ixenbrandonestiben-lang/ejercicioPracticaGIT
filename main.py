@@ -6,4 +6,16 @@ def menu():
     print("3. Consultar saldo")
     print("4. Salir")
     print(input("Seleccione una opcion: "))
+
+saldo = 1000
     
+def retirar():
+    print("Retirar dinero")
+    print("Ingrese la cantidad a retirar: ")
+    cantidad = int(input())
+    if cantidad > saldo:
+        print("No tienes suficiente saldo")
+    else:
+        saldo -= cantidad
+        print("Has retirado: ", cantidad)
+        print("Tu nuevo saldo es: ", saldo)
