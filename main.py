@@ -32,3 +32,19 @@ def saldo():
     print("Consultar saldo")
     print("Tu saldo es: ", saldo)
     
+while True:
+    try
+        opcion = int(input())
+        if opcion == 1:
+            retirar()
+        elif opcion == 2:
+            depositar()
+        elif opcion == 3:
+            saldo()
+        elif opcion == 4:
+            print("Gracias por usar el cajero automatico")
+            break
+        else:
+            print("Opcion no valida")
+    except ValueError:
+        print("Por favor ingrese un numero valido") 
