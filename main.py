@@ -28,3 +28,7 @@ def depositar():
     print("Has depositado: ", cantidad)
     print("Tu nuevo saldo es: ", saldo)
     
+def saldo():
+    print("Consultar saldo")
+    print("Tu saldo es: ", saldo)
+    
